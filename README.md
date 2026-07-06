@@ -1,5 +1,7 @@
 # Threads keyword scraper
 
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5lkul6zokrKA_ARi5ZqPjDGXYxhFC_ZiCGSJ5KR_j7-V2M-jnLEI4_hA&s=10" alt="scraping meme">
+
 threads_scraper.py — search Threads (threads.net) for a keyword and save the top-N posts (ranked by engagement) to a CSV file.
 
 
