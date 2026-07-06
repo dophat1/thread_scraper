@@ -1,0 +1,9 @@
+__pycache__
+
+/thread_scraper_venv
+
+thread_analysis.ipynb
+
+/threads_profile
+
+*.csv
